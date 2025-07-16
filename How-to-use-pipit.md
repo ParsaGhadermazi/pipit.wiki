@@ -1,0 +1,1 @@
+In this tutorial you learn how to use pipit's basic funcionalities
